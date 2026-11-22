@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<h3 align="center">在日本租一台 Mac<br>在家里远程用上它</h3>
+<h3 align="center">在日本租一台 Mac，在家里远程用上它</h3>
 
 <p align="center">
   <a href="https://remomac.com">官网</a> ·
