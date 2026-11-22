@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="brand/remomac-lockup.svg" alt="remomac" height="56">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="brand/remomac-lockup-dark.svg">
+    <img src="brand/remomac-lockup.svg" alt="remomac" height="56">
+  </picture>
 </p>
 
 <h3 align="center">在日本租一台 Mac<br>在家里远程用上它</h3>
